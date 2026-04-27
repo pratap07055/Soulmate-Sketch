@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Your Soulmate</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+  text-align: center;
+  color: #333;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 28px;
+  color: #d6336c;
+}
+
+p {
+  font-size: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e63956;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 12px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+  <h1>💖 Discover Your Soulmate</h1>
+  <p>Get your personalized love story & future partner insights</p>
+
+  <div class="box">
+    <input type="text" placeholder="Your Name">
+    <input type="date">
+    <input type="text" placeholder="Partner Preference (Optional)">
+
+    <button onclick="showMessage()">Reveal My Love Story</button>
+  </div>
+
+  <div class="box" id="result" style="display:none;">
+    <h2>✨ Your Reading is Ready!</h2>
+    <p>We are preparing your personalized love report...</p>
+  </div>
+
+  <div class="footer">
+    *For entertainment purposes only.
+  </div>
+
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+</html>
